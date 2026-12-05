@@ -69,13 +69,13 @@ window.JERI_ROTA_SERVICES = {
     title: "Transfer Hilux 4x4",
     lead: "Transfer compartilhado ou privativo com atendimento direto e detalhes combinados antes da viagem.",
     hero: "/Hillux.jpg",
-    summary: [["Valor inicial", "R$ 800 por veículo/trecho"], ["Modalidade", "Privativa; compartilhada sob consulta"], ["Rota e horário", "Confirmados na proposta"]],
+    summary: [["Privativo até 4 passageiros", "R$ 950 por veículo/trecho"], ["Privativo de 5 a 6 passageiros", "R$ 1.150 por veículo/trecho"], ["Privativo via praias", "R$ 1.400 por veículo/trecho"], ["Compartilhado", "R$ 300 por pessoa/trecho"]],
     description: "Informe origem, destino, data e número de passageiros. A equipe verifica a opção adequada e envia a proposta com valor, modalidade, rota, duração estimada e orientações para o deslocamento.",
     route: ["Envie origem, destino, data, quantidade de passageiros, bagagens e horário desejado.", "A equipe verifica rota, duração estimada, modalidade, capacidade e disponibilidade.", "Você recebe a proposta com valor do trecho e confirma os dados.", "Após a confirmação manual da reserva, horário e local de embarque são enviados pelo WhatsApp."],
     included: ["Veículo e motorista para o trecho confirmado", "Transfer conforme a rota e modalidade descritas na proposta", "Orientações de embarque", "Atendimento pelo WhatsApp"],
     notIncluded: ["Paradas, desvios ou trechos adicionais não combinados", "Serviços extras não descritos na proposta", "Despesas pessoais durante o trajeto"],
     gallery: [["/Hillux.jpg", "Hilux 4x4 para transfer"], ["/img/transfer-hero-duna-mar.jpg", "Transfer pelas paisagens da região"], ["/img/transfer-jeri.jpg", "Transfer para Jericoacoara"]],
-    important: ["O valor de R$ 800 é uma referência inicial por veículo e por trecho; rota, capacidade, data e modalidade podem alterar o valor final.", "Origem, destino, duração estimada, horários, pontos de encontro e bagagens devem ser confirmados antes do pagamento.", "A solicitação enviada pelo site não confirma automaticamente a reserva; a equipe confirma disponibilidade e condições pelo WhatsApp."],
+    important: ["Os valores apresentados são referências iniciais para Fortaleza ↔ Jericoacoara, em ambos os sentidos, sujeitos à data, capacidade, rota e disponibilidade. Consulte condições para ida e volta.", "Pagamento: 50% na reserva e 50% no dia do serviço; pagamento integral antecipado opcional.", "Origem, destino, duração estimada, horários, pontos de encontro e bagagens devem ser confirmados antes do pagamento.", "A solicitação enviada pelo site não confirma automaticamente a reserva; a equipe confirma disponibilidade e condições pelo WhatsApp."],
     message: "Olá! Quero cotar um Transfer Hilux 4x4."
   },
   "rota-das-emocoes": {
